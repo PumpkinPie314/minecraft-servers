@@ -1,0 +1,48 @@
+version: '3.8'
+
+services:
+  minecraft-server:
+    image: itzg/minecraft-server:latest
+    container_name: slumberland-server
+    network_mode: host
+    environment:
+      # Server Type Configuration
+      TYPE: NEOFORGE
+      VERSION: 1.20.1
+      NEOFORGE_VERSION: 47.1.106
+      
+      # Packwiz Configuration
+      PACKWIZ_URL: http://localhost:8080/pack.toml
+      
+      # Server Configuration
+      EULA: "TRUE"
+      SERVER_NAME: "Slumberland"
+      MOTD: "Welcome to Slumberland - the minecraft roleplaying experience for whimsical sleepers"
+      GAMEMODE: survival
+      ENABLE_COMMAND_BLOCK: "true"
+      MAX_WORLD_SIZE: 29999984
+      VIEW_DISTANCE: 10
+      
+      # Memory Configuration
+      MEMORY: 4G
+      JVM_OPTS: "-XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:+AlwaysPreTouch -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1"
+      
+      # Logging
+      ENABLE_ROLLING_LOGS: "true"
+      
+    volumes:
+      - ./minecraft-data:/data
+    
+    restart: unless-stopped
+    
+    # Health check
+    healthcheck:
+      test: ["CMD", "mc-health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 120s
+
+volumes:
+  minecraft-data:
+    driver: local

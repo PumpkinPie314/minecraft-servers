@@ -1,0 +1,13 @@
+name = "Trotting Wagons"
+filename = "trotting_wagons-1.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/X8CywXiK/versions/GFIuxbhk/trotting_wagons-1.0.3.jar"
+hash-format = "sha512"
+hash = "a8b89b22260f85600f19574cee2f19cfac047bc7d35a97dea91ebc681e5b28e29c3c008f75cfae1cd21481ed26835a8235229b186f17e82fff9206cfd65a8805"
+
+[update]
+[update.modrinth]
+mod-id = "X8CywXiK"
+version = "GFIuxbhk"
