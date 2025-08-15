@@ -4,7 +4,6 @@ services:
   minecraft-server:
     image: itzg/minecraft-server:latest
     container_name: slumberland-server
-    network_mode: host
     environment:
       # Server Type Configuration
       TYPE: NEOFORGE
@@ -12,7 +11,7 @@ services:
       NEOFORGE_VERSION: 47.1.106
       
       # Packwiz Configuration
-      PACKWIZ_URL: http://localhost:8080/pack.toml
+      PACKWIZ_URL: https://raw.githubusercontent.com/PumpkinPie314/minecraft-servers/refs/heads/main/packwiz/pack.toml 
       
       # Server Configuration
       EULA: "TRUE"
@@ -24,9 +23,8 @@ services:
       VIEW_DISTANCE: 10
       
       # Memory Configuration
-      MEMORY: 4G
-      JVM_OPTS: "-XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:+AlwaysPreTouch -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1"
-      
+      MEMORY: 8G
+      USE_MEOWICE_FLAGS: "true"
       # Logging
       ENABLE_ROLLING_LOGS: "true"
       

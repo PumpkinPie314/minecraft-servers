@@ -145,11 +145,6 @@ hash = "765987a78e5d8c782d0da2de99998b43b5907d6c41347d3804045ad109e4a586"
 metafile = true
 
 [[files]]
-file = "mods/plenty-of-golems.pw.toml"
-hash = "606fef5b2c92a14c712e13d524b2ba8ebcfa48007744377d948301eb824fdf42"
-metafile = true
-
-[[files]]
 file = "mods/polymorph.pw.toml"
 hash = "4ab869d8784f4ac318b5c92fa3d9e65f997352b8b57f34b409ca6f171637f0fe"
 metafile = true
