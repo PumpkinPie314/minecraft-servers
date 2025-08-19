@@ -1,0 +1,13 @@
+name = "Nature's Spirit"
+filename = "natures_spirit-2.2.4-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "eb97a3009ebcc3913724edbb0b068de11df1d7cc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6445117
+project-id = 1044992

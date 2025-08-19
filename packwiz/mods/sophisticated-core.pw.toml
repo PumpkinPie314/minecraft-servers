@@ -3,11 +3,11 @@ filename = "sophisticatedcore-1.20.1-1.2.80.1073.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/nmoqTijg/versions/6gtOo1Q6/sophisticatedcore-1.20.1-1.2.80.1073.jar"
-hash-format = "sha512"
-hash = "bccfae8f42810bcdb9b1556b7e62acd7d76e873b2ca98f1f0cfb068204fe90e53d1905b53afaab7ca6d7cdecc1ac6e51c1d32a1ec7f336ede302577ee97fffa5"
+hash-format = "sha1"
+hash = "fdaef9b68060e6fac7b2858dda22a1aa011868ce"
+mode = "metadata:curseforge"
 
 [update]
-[update.modrinth]
-mod-id = "nmoqTijg"
-version = "6gtOo1Q6"
+[update.curseforge]
+file-id = 6859221
+project-id = 618298

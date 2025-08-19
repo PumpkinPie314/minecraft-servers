@@ -1,13 +1,13 @@
-name = "SlumberlandModpack"
-author = "pumpkin-and-co"
-version = "1.0.0"
+name = "Silly Billy Pack"
+author = "KingslayerEx"
+version = "1.20.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "af232f72e43b358516a3da1539ae7ac94b11bf870e0f99f0e9224069c0b43df9"
+hash = "81515e404e8c2d6efafe7df89f0c56c5d1b843d68830c0847b990dbd7cd1e47d"
 
 [versions]
+forge = "47.4.6"
 minecraft = "1.20.1"
-neoforge = "47.1.106"

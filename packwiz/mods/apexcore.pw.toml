@@ -1,0 +1,13 @@
+name = "ApexCore"
+filename = "apexcore-1.20.1-10.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3b99cb7fb629a8530922b47df07eaca29cc79343"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4702159
+project-id = 550778
